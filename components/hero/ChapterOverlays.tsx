@@ -39,6 +39,10 @@ export function ChapterOverlays({ currentFrame }: ChapterOverlaysProps) {
           positionClasses =
             "left-6 md:left-16 lg:left-24 inset-y-0 my-auto h-fit";
           textAlignClasses = "text-left";
+        } else if (chapter.desktopPosition === "top-left") {
+          positionClasses =
+            "left-6 md:left-16 lg:left-24 top-24 md:top-28";
+          textAlignClasses = "text-left";
         } else if (chapter.desktopPosition === "top-center") {
           positionClasses =
             "inset-x-0 mx-auto top-24 md:top-28 lg:top-32";

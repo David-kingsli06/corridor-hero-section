@@ -10,7 +10,7 @@ export interface Chapter {
   /** First frame that shows the text, when the scene needs longer to settle. */
   textFrom?: number;
   // Position config on desktop
-  desktopPosition: "lower-left" | "mid-left" | "top-center";
+  desktopPosition: "lower-left" | "mid-left" | "top-left" | "top-center";
   // Horizontal focal point for portrait / mobile (0 to 1)
   mobileFocalX: number;
   // Whether this chapter uses dusk theme (limestone text)
@@ -48,8 +48,7 @@ export const CHAPTERS: Chapter[] = [
     body: "Honest stone and patient detail, made to age with grace.",
     startFrame: 191,
     endFrame: 285,
-    textFrom: 252,
-    desktopPosition: "top-center",
+    desktopPosition: "top-left",
     mobileFocalX: 0.50,
     isDusk: false,
   },
