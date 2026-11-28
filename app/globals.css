@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --color-limestone: #F1E9DC;
+  --color-sandstone: #C9A784;
+  --color-teal: #12343B;
+  --color-ink: #10181A;
+  --color-saffron: #E2A23B;
+  --color-haze: #EAE0D0;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-soft: cubic-bezier(0.4, 0, 1, 1);
+}
+
+@theme inline {
+  --color-limestone: var(--color-limestone);
+  --color-sandstone: var(--color-sandstone);
+  --color-teal: var(--color-teal);
+  --color-ink: var(--color-ink);
+  --color-saffron: var(--color-saffron);
+  --color-haze: var(--color-haze);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-geist), system-ui, sans-serif;
+  --font-mono: var(--font-geist), system-ui, sans-serif;
+}
+
+html, body {
+  background-color: var(--color-limestone);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/*
+ * Never use `overflow-x: hidden` here: on html + body it turns body into a
+ * scroll container and the sticky hero scrolls away. `clip` does not.
+ */
+body {
+  overflow-x: clip;
+}
+
+/* Custom focus outline */
+:focus-visible {
+  outline: 2px solid var(--color-saffron);
+  outline-offset: 3px;
+}
+
+/* Hide scrollbar on Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
